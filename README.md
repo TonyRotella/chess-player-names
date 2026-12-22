@@ -1,7 +1,7 @@
 # Chess player names
 
 A list of chess players in one compact file: for each person the spelling of the
-name, other and former names, FIDE id, title, federation, years of birth and
+name, other and former names, FIDE id, title, federation, dates of birth and
 death, peak rating and rating history. A program can use it to give a player one
 spelling across many games.
 
