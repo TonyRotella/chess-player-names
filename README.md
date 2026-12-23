@@ -8,9 +8,9 @@ spelling across many games.
 | | |
 |---|---|
 | Issue | October 2026 |
-| File | `player-list-2026-10.bin` (34,824,199 bytes) |
+| File | `player-list-2026-10.bin` (34,828,319 bytes) |
 | People | 596,899, of whom 586,072 have a FIDE id |
-| Other names | 45,568 |
+| Other names | 46,675 |
 
 `manifest.json` gives the current file's name, size and SHA-256.
 
@@ -35,6 +35,8 @@ All credit for the data goes to them.
 ## What the conversion changed (December 2026)
 
 - The marks that tell namesakes apart (`Kovac, Darko2`) are cut from 12,337 names.
+- "Dr" and "Prof" are cut from 2,059 names (`Abele, Klaus, Dr.` is
+  `Abele, Klaus`); the name with the title stays as an other name.
 - Apostrophes, spaces, commas and letter case are made uniform
   (`AARAB,ILIAS` is `Aarab, Ilias`).
 - A FIDE id that stands on several people (8 ids) is taken off all of them.
